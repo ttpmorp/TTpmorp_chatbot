@@ -1,0 +1,16 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+bridge/node_modules/
+
+# Autenticação WhatsApp (Sessão Privada)
+bridge/.wwebjs_auth/
+
+# Variáveis de Ambiente e Segredos
+backend/.env
+.env
