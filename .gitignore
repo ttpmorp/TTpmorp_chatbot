@@ -5,6 +5,8 @@ backend/__pycache__/
 *.pyo
 *.pyd
 
+*.html
+
 # Node.js
 bridge/node_modules/
 
